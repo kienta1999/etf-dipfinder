@@ -1,0 +1,57 @@
+> Run by: Muse Spark (muse-spark-1.3) — full panel
+
+# catalyst — 2026-11-30
+| rank | ETF | score | one-line reason (this lens only) | key source |
+| 1 | DRAM | 9 | 10-band (company-confirmed Micron Q1 call Dec 17, <90d, one-sided memory guide) minus 1, earnings can still miss | Micron IR release Nov 19, 2026 (GlobeNewswire) |
+| 2 | REMX | 8 | 8-band, DFARS Jan 1, 2027 non-China magnet ban confirmed, partly priced and waivers expected (ledger truce; No58-2026 suspension to Jan 10, 2027)| DFARS 252.225-7052 (acquisition.gov, MAY 2024); FR 89 FR 46816 |
+| 3 | TAN | 8 | 8-band, Section 232 MIPs/duty effective Dec 4, 2026, confirmed by proclamation, partly priced since Aug 6 signing | White House Proclamation 11052, 91 FR 51975, signed Aug 6, 2026 |
+| 4 | PBW | 8 | 8-band, same Dec 4 Section 232 floor, US-tilted clean basket captures the MIP benefit | White House Proclamation 11052, effective Dec 4, 2026 |
+| 5 | EWY | 8 | 8-band, Korea 2027 budget statutory deadline Dec 2, 2026, 21.3tn won AI/semi +97%, contested not yet law (ledger budget-Dec2; 301-Korea proposal, comments due Jan 5, 2027, also two-way)| President Lee budget address Nov 2, 2026 (Yonhap/korea.kr) |
+| 6 | PSI | 8 | 8-band, floored by Micron Dec 17 call; Broadcom Q4 print Dec 9 adds a second confirmed date | Micron IR release Nov 19, 2026; Broadcom release Nov 9, 2026 |
+| 7 | XSD | 8 | 8-band, floored by Micron Dec 17 call; Broadcom Q4 print Dec 9 adds a second confirmed date (ledger AMD-CES Jan 5, 2027 also dated)| Micron IR release Nov 19, 2026; Broadcom release Nov 9, 2026 |
+| 8 | SOXX | 8 | 8-band, floored by Micron Dec 17 call; Broadcom Q4 print Dec 9 adds a second confirmed date | Micron IR release Nov 19, 2026; Broadcom release Nov 9, 2026 |
+| 9 | SMH | 8 | 8-band, floored by Micron Dec 17 call; Broadcom Q4 print Dec 9 adds a second confirmed date | Micron IR release Nov 19, 2026; Broadcom release Nov 9, 2026 |
+| 10 | AIPO | 8 | 8-band, CES Jan 6-9, 2027 confirmed plus GTC March 2027 (month undisputed, start day disputed, scored on what holds under both) | ces.tech (CTA announcement Nov 17, 2026); nvidia.com/gtc |
+| 11 | ARKQ | 8 | 8-band, CES Jan 6-9, 2027 confirmed plus GTC March 2027 (month undisputed, start day disputed, scored on what holds under both) | ces.tech (CTA announcement Nov 17, 2026); nvidia.com/gtc |
+| 12 | BAI | 8 | 8-band, CES Jan 6-9, 2027 confirmed plus GTC March 2027 (month undisputed, start day disputed, scored on what holds under both) | ces.tech (CTA announcement Nov 17, 2026); nvidia.com/gtc |
+| 13 | BOTZ | 8 | 8-band, CES Jan 6-9, 2027 confirmed plus GTC March 2027 (month undisputed, start day disputed, scored on what holds under both) | ces.tech (CTA announcement Nov 17, 2026); nvidia.com/gtc |
+| 14 | ROBO | 8 | 8-band, CES Jan 6-9, 2027 confirmed plus GTC March 2027 (month undisputed, start day disputed, scored on what holds under both) | ces.tech (CTA announcement Nov 17, 2026); nvidia.com/gtc |
+| 15 | QTUM | 8 | 8-band, CES Jan 6-9, 2027 confirmed plus GTC March 2027 (month undisputed, start day disputed, scored on what holds under both) (ledger CES-2027)| ces.tech (CTA announcement Nov 17, 2026); nvidia.com/gtc |
+| 16 | AIQ | 8 | 8-band, CES Jan 6-9, 2027 confirmed plus GTC March 2027 (month undisputed, start day disputed, scored on what holds under both) | ces.tech (CTA announcement Nov 17, 2026); nvidia.com/gtc |
+| 17 | VNM | 8 | 8-band, FTSE tranche 2 effective Mar 22, 2027 confirmed, one-sided index-inclusion flows (+20% weight) | LSEG/FTSE Russell FAQ v1.3, Aug 2026 |
+| 18 | ICLN | 7 | Floor 7, Dec 4 Section 232, but global/importer-heavy basket blunts the one-sided MIP benefit vs PBW | White House Proclamation 11052, effective Dec 4, 2026 |
+| 19 | XAR | 7 | Floor 7, FY27 CR expires Dec 11, 2026 confirmed, outcome cuts both ways so no lift above the floor (ledger 12-11)| P.L. 119-103 Div. A sec. 106(3) (congress.gov) |
+| 20 | SHLD | 7 | Floor 7, FY27 CR expires Dec 11, 2026 confirmed, outcome cuts both ways so no lift above the floor | P.L. 119-103 Div. A sec. 106(3) (congress.gov) |
+| 21 | PPA | 7 | Floor 7, FY27 CR expires Dec 11, 2026 confirmed, outcome cuts both ways so no lift above the floor | P.L. 119-103 Div. A sec. 106(3) (congress.gov) |
+| 22 | ITA | 7 | Floor 7, FY27 CR expires Dec 11, 2026 confirmed, outcome cuts both ways so no lift above the floor | P.L. 119-103 Div. A sec. 106(3) (congress.gov) |
+| 23 | GRID | 7 | Floor 7, Surface Transportation Extension ends Dec 11, 2026 confirmed, reauthorization vs lapse cuts both ways (ledger Hinojosa: TX governor-elect takes office Jan 19, 2027, moratorium pledge unresolved)| P.L. 119-103 Div. C sec. 3002(2) (congress.gov) |
+| 24 | PAVE | 7 | Floor 7, Surface Transportation Extension ends Dec 11, 2026 confirmed, reauthorization vs lapse cuts both ways | P.L. 119-103 Div. C sec. 3002(2) (congress.gov) |
+| 25 | URA | 7 | 8-band (Cameco Q4 results Feb 12, 2027 confirmed) minus 1, earnings are two-way and Q3 just missed | Cameco Q3 2026 release Oct 30, 2026 (SEC 6-K ex-99.1) |
+| 26 | NLR | 7 | 8-band (Cameco Q4 results Feb 12, 2027 confirmed) minus 1, earnings are two-way and Q3 just missed (ledger Cameco-FY)| Cameco Q3 2026 release Oct 30, 2026 (SEC 6-K ex-99.1) |
+| 27 | URNM | 7 | 8-band (Cameco Q4 results Feb 12, 2027 confirmed) minus 1, earnings are two-way and Q3 just missed | Cameco Q3 2026 release Oct 30, 2026 (SEC 6-K ex-99.1) |
+| 28 | SLV | 6 | 6-band, only dated trigger is symmetric Dec 9 FOMC (plus Dec 4 payrolls), timing not direction | federalreserve.gov fomccalendars.htm, Dec 8-9, 2026 |
+| 29 | SIL | 6 | 6-band, only dated trigger is symmetric Dec 9 FOMC (plus Dec 4 payrolls), timing not direction | federalreserve.gov fomccalendars.htm, Dec 8-9, 2026 |
+| 30 | GLD | 6 | 6-band, only dated trigger is symmetric Dec 9 FOMC, timing not direction | federalreserve.gov fomccalendars.htm, Dec 8-9, 2026 |
+| 31 | GDXJ | 6 | 6-band, only dated trigger is symmetric Dec 9 FOMC, timing not direction | federalreserve.gov fomccalendars.htm, Dec 8-9, 2026 |
+| 32 | GDX | 6 | 6-band, only dated trigger is symmetric Dec 9 FOMC, timing not direction | federalreserve.gov fomccalendars.htm, Dec 8-9, 2026 |
+| 33 | DTCR | 6 | 6-band, rate story whose only dated trigger is symmetric Dec 9 FOMC, timing not direction | federalreserve.gov fomccalendars.htm, Dec 8-9, 2026 |
+| 34 | KWEB | 6 | 6-band, KL arrangement expiry Jan 10, 2027 confirmed but renewal vs snapback cuts both ways (ledger truce; 301-excess-capacity proposal, comments due Jan 5, 2027, also two-way)| MOFCOM/GACC Announcement 2026 No. 58, Nov 9, 2026 |
+| 35 | FXI | 6 | 6-band, KL arrangement expiry Jan 10, 2027 confirmed but renewal vs snapback cuts both ways | MOFCOM/GACC Announcement 2026 No. 58, Nov 9, 2026 |
+| 36 | LIT | 6 | 6-band, KL suspension of lithium-battery controls expires Jan 10, 2027, two-way; no confirmed earnings date (ledger truce)| MOFCOM/GACC Announcement 2026 No. 58, Nov 9, 2026 |
+| 37 | ARGT | 6 | 6-band, presidential election Oct 24, 2027 set by law and Milei confirmed candidacy Nov 14, but binary two-way (ledger bond: Globales coupon Jan 9, 2027 also dated, two-way)| Argentine National Electoral Code; Milei statement Nov 14, 2026 |
+| 38 | UFO | 5 | 6-band (Planet Labs results Dec 10, 2026 confirmed) minus 1, SpaceX Dec 8 lockup expiry (797.6m shares) is a headwind | Planet Labs release Nov 10, 2026; SpaceX prospectus lockup |
+| 39 | ARKX | 5 | 6-band (Planet Labs results Dec 10, 2026 confirmed) minus 1, SpaceX Dec 8 lockup expiry (797.6m shares) is a headwind | Planet Labs release Nov 10, 2026; SpaceX prospectus lockup |
+| 40 | COPX | 4 | 4-band, no confirmed dated trigger; possible US copper tariff Jan 2027 unconfirmed, ICSG sees surplus widening in 2027 | ICSG forecast Oct 14, 2026 (Reuters/Mining Weekly) |
+| 41 | XME | 4 | 4-band, no confirmed dated trigger; possible US copper tariff Jan 2027 unconfirmed, ICSG sees surplus widening in 2027 | ICSG forecast Oct 14, 2026 (Reuters/Mining Weekly) |
+| 42 | PICK | 4 | 4-band, no confirmed dated trigger; possible US copper tariff Jan 2027 unconfirmed, ICSG sees surplus widening in 2027 | ICSG forecast Oct 14, 2026 (Reuters/Mining Weekly) |
+| 43 | WGMI | 4 | 4-band, no confirmed dated trigger, flows-driven tape with no date on the calendar | Dossier sec. C (record Nov outflows context); no dated trigger found |
+| 44 | BLOK | 4 | 4-band, no confirmed dated trigger, flows-driven tape with no date on the calendar | Dossier sec. C; no dated trigger found |
+| 45 | ETHA | 4 | 4-band, no dated SEC decision for spot funds; only dated items are leveraged-product filings, not a spot trigger | Crypto Lunar SEC deadlines list, updated Nov 29, 2026 |
+| 46 | IBIT | 4 | 4-band, no dated SEC decision for spot funds; only dated items are leveraged-product filings, not a spot trigger | Crypto Lunar SEC deadlines list, updated Nov 29, 2026 |
+Top-3 notes: DRAM scores 9 on Micron's own fiscal Q1 2027 call, confirmed for Thursday, Dec. 17, 2026 at 2:30 p.m. MT in the company's Nov. 19, 2026 release, with guided revenue of $61.5bn ±$1.5bn and over 75% of 2027 output already committed. The date is inside 90 days, company-confirmed, and directly moves a memory-concentrated fund, so it earns the 10-band minus 1 only because an earnings print can still miss. TAN scores 8 on the Section 232 polysilicon proclamation, signed Aug. 6, 2026 and effective 12:01 a.m. ET Dec. 4, 2026, with minimum import prices of $0.22/W for cells and $0.38/W for modules plus a 15% duty on derivatives. It is a confirmed, near, one-sided benefit for US module makers, held to 8 rather than 10 because it has been public since August and TAN also holds importers the tariffs hurt. REMX scores 8 on DFARS 252.225-7052, which bars delivery of China/Russia/Iran/North Korea-mined, refined or separated NdFeB/SmCo magnet material from Jan. 1, 2027, a date confirmed in the clause text (FR 89 FR 46816) and re-verified through Nov. 28. It is held to 8 rather than 10 because waivers are expected beyond Jan. 1 (AIA, Oct. 8, 2026) and REMX itself holds Chinese names, so the benefit is diluted.
+Disagreements with the dossier's first-pass memo:
+- The memo says space has "no space-thesis event, just multiple compression" — Planet Labs reports Q3 FY2027 results Dec. 10, 2026 (confirmed Nov. 10) and SpaceX's final 180-day lockup tranche (797.6m shares) expires Dec. 8, so space does have dated events; the lockup is a headwind, which is why UFO/ARKX score 5, not 6.
+- The memo treats the Dec. 4 Section 232 event as equally positive for clean energy — ICLN's global, importer-heavy basket blunts the one-sided MIP benefit, so ICLN stays at its floor of 7 while the more US-tilted PBW lifts to 8.
+- The memo frames Argentina as an election bet with no date attached — the Oct. 24, 2027 first round is set by law (fourth Sunday in October) and Milei confirmed on Nov. 14, 2026 that he will seek re-election, so ARGT has a confirmed dated event; it scores 6 only because the outcome is binary and two-way.
+- The memo's ai/robot section names no dated trigger, but CES 2027 (Jan. 6-9, confirmed by CTA Nov. 17, 2026) plus GTC in March 2027 (month undisputed) are confirmed showcases, which is why the theme scores 8 — scored on what holds under both GTC start-day readings, not on the disputed Mar. 14 vs Mar. 15 start.
+- The memo's ~99% Dec. 9 FOMC hike pricing does not lift any theme above 6: a hike decision is a symmetric event and the 6-band cap applies regardless of how certain the outcome looks.
