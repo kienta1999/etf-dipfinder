@@ -1,0 +1,45 @@
+,theme,bucket,why
+XSD,semis,buy,"buy: cause 7 >= 7, stabilizing, R/R 1.84 >= 1.3, #1 in theme"
+PSI,semis,alt,"qualifies, but theme #2 behind XSD (one buy per theme)"
+SOXX,semis,alt,"qualifies, but theme #3 behind XSD (one buy per theme)"
+XAR,defense-us,buy,"buy: cause 7 >= 7, stabilizing, R/R 2.09 >= 1.3, #1 in theme"
+QTUM,ai/robot,buy,"buy: cause 7 >= 7, stabilizing, R/R 1.59 >= 1.3, #1 in theme"
+GRID,grid/infra,buy,"buy: cause 7 >= 7, stabilizing, R/R 1.54 >= 1.3, #1 in theme"
+BAI,ai/robot,alt,"qualifies, but theme #2 behind QTUM (one buy per theme)"
+AIQ,ai/robot,alt,"qualifies, but theme #3 behind QTUM (one buy per theme)"
+PICK,base-metals,watch,watch: no catalyst >= 7 (catalyst 4) and not stabilizing
+ROBO,ai/robot,alt,"qualifies, but theme #4 behind QTUM (one buy per theme)"
+XME,base-metals,alt,"qualifies, but theme #2 behind PICK (one buy per theme)"
+REMX,rare-earth,buy,"buy: cause 8 >= 7, stabilizing, R/R 6.90 >= 1.3, #1 in theme"
+ARKQ,ai/robot,alt,"qualifies, but theme #5 behind QTUM (one buy per theme)"
+AIPO,ai/robot,alt,"qualifies, but theme #6 behind QTUM (one buy per theme)"
+SMH,semis,alt,"qualifies, but theme #4 behind XSD (one buy per theme)"
+BOTZ,ai/robot,alt,"qualifies, but theme #7 behind QTUM (one buy per theme)"
+COPX,base-metals,watch,watch: no catalyst >= 7 (catalyst 4) and not stabilizing
+SHLD,defense-us,alt,"qualifies, but theme #2 behind XAR (one buy per theme)"
+NLR,nuclear,watch,watch: no catalyst >= 7 (catalyst 6) and not stabilizing
+URA,nuclear,alt,"qualifies, but theme #2 behind NLR (one buy per theme)"
+EWY,korea,buy,"buy: cause 7 >= 7, stabilizing, R/R 1.74 >= 1.3, #1 in theme"
+URNM,nuclear,alt,"qualifies, but theme #3 behind NLR (one buy per theme)"
+ITA,defense-us,alt,"qualifies, but theme #3 behind XAR (one buy per theme)"
+ICLN,clean,watch,watch: cause 5 < 7
+GLD,gold,watch,watch: no catalyst >= 7 (catalyst 4) and not stabilizing; core path: necessity 6 < 8
+GDXJ,gold,watch,watch: no catalyst >= 7 (catalyst 4) and not stabilizing; core path: necessity 6 < 8
+UFO,space,buy,"buy: cause 8 >= 7, stabilizing, R/R 4.26 >= 1.3, #1 in theme"
+ARKX,space,alt,"qualifies, but theme #2 behind UFO (one buy per theme)"
+DTCR,reit,watch,watch: cause 5 < 7; no catalyst >= 7 (catalyst 6) and not stabilizing
+GDX,gold,watch,watch: no catalyst >= 7 (catalyst 4) and not stabilizing; core path: necessity 6 < 8
+DRAM,semis,alt,"qualifies, but theme #5 behind XSD (one buy per theme)"
+PBW,clean,watch,watch: cause 5 < 7
+TAN,solar,watch,watch: cause 5 < 7
+VNM,vietnam,watch,watch: cause 5 < 7
+LIT,lithium,watch,watch: cause 5 < 7; no catalyst >= 7 (catalyst 6) and not stabilizing
+SLV,silver,watch,watch: cause 5 < 7; no catalyst >= 7 (catalyst 2) and not stabilizing
+FXI,china,watch,watch: cause 5 < 7; no catalyst >= 7 (catalyst 6) and not stabilizing
+KWEB,china,watch,watch: cause 5 < 7; no catalyst >= 7 (catalyst 6) and not stabilizing
+SIL,silver,watch,watch: cause 5 < 7; no catalyst >= 7 (catalyst 4) and not stabilizing
+ARGT,argentina,watch,watch: cause 5 < 7
+BLOK,crypto-equity,watch,watch: cause 5 < 7; no catalyst >= 7 (catalyst 4) and not stabilizing
+WGMI,crypto-equity,watch,watch: cause 5 < 7
+IBIT,crypto-spot,watch,watch: cause 5 < 7; no catalyst >= 7 (catalyst 2) and not stabilizing
+ETHA,crypto-spot,watch,watch: cause 5 < 7; no catalyst >= 7 (catalyst 2) and not stabilizing
