@@ -772,3 +772,7 @@ Full panel by Muse Spark (scan as of the 2026-12-02 close): 42 candidates in 20 
 ## 2026-12-03-r2 — etf-dip-pick-lite
 
 Lite run by Claude Opus 5.5 (claude-opus-5-5), scan as of the 2026-12-02 close: 42 candidates in 20 themes, 23 searches (20 themes + regime + 2 NLR spot-check). Buy NLR, VNM; core none; alt URA, URNM, GDX; avoid none. Seven themes unverified (rare-earth, solar, clean, china, argentina, crypto-equity, defense-us) and capped at cause 5. One rank deviation (VNM up to #2), no bucket overrides. NLR spot-check: term price record $99/lb (Oct 31) confirmed; Cameco Feb 12 carried forward. Tranche: all in ($30.8k NLR / $69.2k VNM, -$11.6k at stops). Memo: log/2026-12-03-r2-lite.md.
+
+## 2026-12-04 — etf-dip-pick panel
+
+Full panel by Muse Spark (scan as of the 2026-12-03 close): 47 candidates in 20 themes. Quick pass (20 theme searches + regime), 4 sequential Muse Spark lenses and a Muse Spark verifier, all fresh subagents with no access to other runs. Buy XSD, XAR, AIQ, NLR, GLD, PICK, AMLP, UFO; core none; avoid none (no cause veto — lowest cause 4); thin QTUM, FCG. No deviations from weighted score, no rule-bucket overrides. Stabilizing: 32 of 47. Tranche: half now, half after the Dec 9 FOMC decision. Verifier: 8 of 8 buys confirmed, 0 demotions; flags: WSTS Autumn 2025 forecast (Autumn 2026 is 1.8T), NLR top-10 ~68.7% Dec 2, IEA 2026 oil demand 102.3 mb/d, Tesla FSD Dec 15 possible vote, GTC start day stays Disputed. Ledger: 12 rows added, none retracted. Memo: log/2026-12-04.md. Model: Muse Spark (muse-spark) — full panel.
