@@ -63,3 +63,8 @@ Disagreements with the dossier's first-pass memo:
 - Banks: the memo calls the hike "mixed". I agree on two-way, but JPMorgan's Jan 14, 2027 Q4 print is an added dated (two-way) event that the memo omits.
 - Defense-us: the memo correctly marks the Dec 11 CR as a floor with a two-way outcome. On its own the event would be band 6; only the computed floor sets 7.
 - Oil/gas: OPEC+ (Nov 29 ministerial) deferred 2027 targets to June 2027, so the oil theme has no near dated reversal trigger.
+
+Orchestrator note (added after the ballot, no score changed): the Phase 3.5 verifier ledgered `USTR-301-Vietnam`
+(USTR Nov 25, 2026 proposal: up to 35% on all goods of Vietnam, 20% only with an Agreement on Reciprocal Trade;
+hearings from 2027-01-25) after this ballot was written. This ballot's VNM row discounted a 20% tariff; the 35%
+reading is why the memo overrides VNM's rule-buy to watch. VNM's catalyst score here is left as the panelist wrote it.
