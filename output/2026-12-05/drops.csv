@@ -1,0 +1,73 @@
+ticker,theme,stage,reason,dd_52w,vs_sma200,rs_spy_3m,rr
+BJK,consumer,0 no data,under 30 closes downloaded,,,,
+AIHY,ai/robot,1 illiquid,20d avg $ volume 0.8M < 5M,,,,
+PHOX,ai/robot,1 illiquid,20d avg $ volume 0.1M < 5M,,,,
+FINX,fin-other,1 illiquid,20d avg $ volume 1.1M < 5M,,,,
+BKCH,crypto-equity,1 illiquid,20d avg $ volume 2.7M < 5M,,,,
+GNOM,biotech,1 illiquid,20d avg $ volume 2.1M < 5M,,,,
+XHE,health-other,1 illiquid,20d avg $ volume 3.3M < 5M,,,,
+XHS,health-other,1 illiquid,20d avg $ volume 4.5M < 5M,,,,
+QCLN,clean,1 illiquid,20d avg $ volume 3.6M < 5M,,,,
+HYDR,hydrogen,1 illiquid,20d avg $ volume 1.4M < 5M,,,,
+FAN,wind,1 illiquid,20d avg $ volume 0.5M < 5M,,,,
+PEJ,consumer,1 illiquid,20d avg $ volume 3.0M < 5M,,,,
+IBUY,consumer,1 illiquid,20d avg $ volume 0.6M < 5M,,,,
+ONLN,consumer,1 illiquid,20d avg $ volume 0.3M < 5M,,,,
+SRVR,reit,1 illiquid,20d avg $ volume 2.5M < 5M,,,,
+GRID,grid/infra,3 theme outside top 20,theme 'grid/infra' ranks #21 by its best dip (dip_score 0.607),-0.19126326412153805,-0.092534472573788,-0.04853675209832686,1.5618927146028996
+EWY,korea,3 theme outside top 20,theme 'korea' ranks #22 by its best dip (dip_score 0.633),-0.32445253698603127,-0.10172093149762873,-0.16364122821043414,1.7456060829824596
+EWZ,brazil,3 theme outside top 20,theme 'brazil' ranks #23 by its best dip (dip_score 0.643),-0.28456594020370163,-0.1437652343714969,-0.1249045328512618,1.5730711962376729
+ARKF,fin-other,3 theme outside top 20,theme 'fin-other' ranks #24 by its best dip (dip_score 0.707),-0.24142183390663896,-0.08141860646714805,-0.12941353318419857,1.959572770911644
+IAI,fin-other,3 theme outside top 20,theme 'fin-other' ranks #24 by its best dip (dip_score 0.707),-0.12657384437967678,-0.03647695467543821,-0.06713314831654094,1.4840922528237344
+EEM,em,3 theme outside top 20,theme 'em' ranks #25 by its best dip (dip_score 0.707),-0.1696390699574024,-0.07165728085755263,-0.08697385874810681,1.440683067954191
+XLK,tech,3 theme outside top 20,theme 'tech' ranks #26 by its best dip (dip_score 0.707),-0.2039109031752785,-0.06497720081414426,-0.08800976432116447,1.4463584037357509
+ARKK,internet/ark,3 theme outside top 20,theme 'internet/ark' ranks #27 by its best dip (dip_score 0.764),-0.22407847800237812,-0.07816283151187098,-0.1127155525604907,1.408463485446114
+ARKW,internet/ark,3 theme outside top 20,theme 'internet/ark' ranks #27 by its best dip (dip_score 0.764),-0.18460526535364907,-0.049010546339526395,-0.0890733998102684,1.2759212064224905
+FDN,internet/ark,3 theme outside top 20,theme 'internet/ark' ranks #27 by its best dip (dip_score 0.764),-0.12193023980787665,-0.01647259260408529,-0.0380566537326279,1.093858814057475
+EUAD,defense-eu,3 theme outside top 20,theme 'defense-eu' ranks #28 by its best dip (dip_score 0.775),-0.1644573079424717,-0.044076959052305686,-0.02519374186659018,1.6443171180332892
+EWT,taiwan,3 theme outside top 20,theme 'taiwan' ranks #29 by its best dip (dip_score 0.785),-0.23864409883143534,-0.06281804153560155,-0.14681686979261233,1.1002690481609219
+QQQ,bench,3 theme outside top 20,theme 'bench' ranks #30 by its best dip (dip_score 0.827),-0.13854882937207924,-0.04372753162013521,-0.0365066382386805,1.1513822300307737
+MAGS,bench,3 theme outside top 20,theme 'bench' ranks #30 by its best dip (dip_score 0.827),-0.11978467241352753,-0.019665869025404903,-0.005852337126735829,1.0337326458481422
+IWM,bench,3 theme outside top 20,theme 'bench' ranks #30 by its best dip (dip_score 0.827),-0.09364348956042867,-0.011986732028051339,-0.013513969831805972,1.1458913623572042
+EWJ,japan,3 theme outside top 20,theme 'japan' ranks #31 by its best dip (dip_score 0.974),-0.08618604092726179,-0.011463268660170556,-0.024188645795129693,0.8758345945413621
+EFA,dev-exus,3 theme outside top 20,theme 'dev-exus' ranks #32 by its best dip (dip_score 0.974),-0.06662990683458014,-0.010279283937782546,-0.010339893774385378,0.9550126834811281
+SPY,bench,2 not a dip,"not lagging SPY over 3m (+0.00%, needs < 0)",-0.06547383230088244,-0.005926063292254424,0.0,0.7914264504901987
+SKYY,software,2 not a dip,"not lagging SPY over 3m (+0.40%, needs < 0)",-0.1208759761188477,0.09633719792387829,0.003986238337629566,0.8672465806443354
+ARKG,biotech,2 not a dip,"not lagging SPY over 3m (+1.46%, needs < 0)",-0.2009864321896745,0.16357444096747598,0.014567558686669035,0.9484545535218122
+IGV,software,2 not a dip,"not lagging SPY over 3m (+1.74%, needs < 0)",-0.10428685711329488,0.06092178183672492,0.01742253439379915,0.8467635319528254
+XLC,comms,2 not a dip,"not lagging SPY over 3m (+1.98%, needs < 0)",-0.09214873910900645,-0.02870691224828037,0.019800764117936187,0.9980419670242346
+ITA,defense-us,2 not a dip,"not lagging SPY over 3m (+2.64%, needs < 0)",-0.1321204212644812,-0.028043138307876747,0.026417545262171105,1.4526585866496537
+XLF,financials,2 not a dip,"not deep: +4.63% vs SMA200 (needs < 0) and -4.65% off 52w high (needs <= -10%); not lagging SPY over 3m (+2.74%, needs < 0)",-0.04645270210404395,0.046333858432620056,0.027366755146803867,0.6386043994182844
+USO,oil/gas,2 not a dip,"not lagging SPY over 3m (+2.85%, needs < 0)",-0.18256354138558406,0.05026940099791366,0.028517840435328456,1.2141171595782738
+XLI,industrials,2 not a dip,"not lagging SPY over 3m (+2.86%, needs < 0)",-0.08257658759104325,-0.01031372375273909,0.028584818925273536,0.9730436017666078
+PAVE,grid/infra,2 not a dip,"not lagging SPY over 3m (+3.44%, needs < 0)",-0.0954327454423961,-0.009593909067473594,0.03437957878343101,0.9218464094034813
+XLE,energy,2 not a dip,"not lagging SPY over 3m (+4.02%, needs < 0)",-0.10154237555734513,0.05512538057459304,0.04021283895844774,1.035477295750802
+PPA,defense-us,2 not a dip,"not lagging SPY over 3m (+4.18%, needs < 0)",-0.11842587320002818,-0.029596149714954723,0.04179332117848289,1.2821352762542673
+JETS,transport,2 not a dip,"not lagging SPY over 3m (+4.54%, needs < 0)",-0.14703246577125373,0.010507882953075587,0.04538299262251522,1.162488470577378
+IHF,health-other,2 not a dip,"not deep: +8.21% vs SMA200 (needs < 0) and -6.40% off 52w high (needs <= -10%); not lagging SPY over 3m (+5.08%, needs < 0)",-0.06398297837277034,0.08214645866866532,0.05078336567233277,0.6912189230387751
+IYT,transport,2 not a dip,"not deep: +2.44% vs SMA200 (needs < 0) and -6.56% off 52w high (needs <= -10%); not lagging SPY over 3m (+5.16%, needs < 0)",-0.06555598192441459,0.02440368297846751,0.05160634362205174,0.7581344620897693
+XT,ai/robot,2 not a dip,"not deep: +4.25% vs SMA200 (needs < 0) and -3.69% off 52w high (needs <= -10%); not lagging SPY over 3m (+5.20%, needs < 0)",-0.03687589837431782,0.0425381309234687,0.052011759746990016,0.3540695716055856
+XRT,consumer,2 not a dip,"not deep: +2.38% vs SMA200 (needs < 0) and -6.58% off 52w high (needs <= -10%); not lagging SPY over 3m (+5.40%, needs < 0)",-0.0658343799464477,0.02375797070522867,0.053983242849286905,0.6321448453899114
+XHB,housing,2 not a dip,"not lagging SPY over 3m (+5.54%, needs < 0)",-0.14345139132386908,-0.0011020010967235372,0.05538700646324057,1.297693840187181
+XBI,biotech,2 not a dip,"not deep: +13.49% vs SMA200 (needs < 0) and -2.98% off 52w high (needs <= -10%); not lagging SPY over 3m (+5.65%, needs < 0)",-0.02984368898565637,0.1349236775992746,0.05647859673740474,0.1937382696859688
+SHLD,defense-us,2 not a dip,"not lagging SPY over 3m (+5.85%, needs < 0)",-0.18516271077431212,-0.031038014529859548,0.05851982991339988,2.0859868805906223
+RSP,bench,2 not a dip,"not deep: +5.20% vs SMA200 (needs < 0) and -1.59% off 52w high (needs <= -10%); not lagging SPY over 3m (+5.97%, needs < 0)",-0.015895773172667327,0.05201023078803102,0.059661383777239396,0.24861622573236697
+XLB,materials,2 not a dip,"not deep: +3.31% vs SMA200 (needs < 0) and -2.43% off 52w high (needs <= -10%); not lagging SPY over 3m (+5.98%, needs < 0)",-0.024304291951866563,0.03312965504903831,0.059802993943512406,0.3016796901277306
+VNQ,reit,2 not a dip,"not deep: +2.81% vs SMA200 (needs < 0) and -3.44% off 52w high (needs <= -10%); not lagging SPY over 3m (+6.75%, needs < 0)",-0.034391517451210385,0.028138233465429652,0.06751359743010055,0.5148278148002953
+XLRE,realestate,2 not a dip,"not deep: +2.87% vs SMA200 (needs < 0) and -2.77% off 52w high (needs <= -10%); not lagging SPY over 3m (+7.06%, needs < 0)",-0.027746255215784443,0.02865950424503727,0.07061535931298135,0.40790504982636416
+ITB,housing,2 not a dip,"not lagging SPY over 3m (+7.58%, needs < 0)",-0.15068393127108892,0.014902892663088307,0.07580496456461139,1.1988926401924727
+IGF,grid/infra,2 not a dip,"not deep: +2.02% vs SMA200 (needs < 0) and -1.97% off 52w high (needs <= -10%); not lagging SPY over 3m (+8.28%, needs < 0)",-0.019694905734575663,0.02024290681707286,0.08275142443260985,0.3733087809167434
+IAK,fin-other,2 not a dip,"not deep: +8.19% vs SMA200 (needs < 0) and -2.44% off 52w high (needs <= -10%); not lagging SPY over 3m (+9.07%, needs < 0)",-0.024355548948707173,0.08186758640559733,0.09071118064436223,0.3466897915962846
+XLU,utilities,2 not a dip,"not deep: +1.18% vs SMA200 (needs < 0) and -5.01% off 52w high (needs <= -10%); not lagging SPY over 3m (+9.08%, needs < 0)",-0.05013664395590678,0.011801578858454231,0.09078010515213941,0.797030550998523
+XLY,discretionary,2 not a dip,"not deep: +4.16% vs SMA200 (needs < 0) and -3.07% off 52w high (needs <= -10%); not lagging SPY over 3m (+9.85%, needs < 0)",-0.03071229433189271,0.04164850690431465,0.09848678190609672,0.3197273903578024
+INDA,india,2 not a dip,"not deep: +7.18% vs SMA200 (needs < 0) and -3.61% off 52w high (needs <= -10%); not lagging SPY over 3m (+10.60%, needs < 0)",-0.03610705958793303,0.07181070657205058,0.10602405777033896,0.5461662945750018
+IHI,health-other,2 not a dip,"not lagging SPY over 3m (+11.23%, needs < 0)",-0.11523531339759119,0.0672800147725745,0.11234581335995719,1.2254291659883494
+WCLD,software,2 not a dip,"not deep: +24.71% vs SMA200 (needs < 0) and -6.78% off 52w high (needs <= -10%); not lagging SPY over 3m (+12.26%, needs < 0)",-0.06780744746407086,0.24707980147903985,0.1225631667830237,0.492692265722621
+PPH,health-other,2 not a dip,"not deep: +12.37% vs SMA200 (needs < 0) and -0.45% off 52w high (needs <= -10%); not lagging SPY over 3m (+12.49%, needs < 0)",-0.00448432975878732,0.12372430368447618,0.1249380144212685,0.05081539039152821
+IBB,biotech,2 not a dip,"not deep: +20.34% vs SMA200 (needs < 0) and +0.00% off 52w high (needs <= -10%); not lagging SPY over 3m (+12.98%, needs < 0)",0.0,0.20343511019179372,0.12977308627864825,0.0
+XLV,health,2 not a dip,"not deep: +14.94% vs SMA200 (needs < 0) and -2.26% off 52w high (needs <= -10%); not lagging SPY over 3m (+13.77%, needs < 0)",-0.022566691430218166,0.14940398523310972,0.1377136760492862,0.27564975225752103
+XLP,staples,2 not a dip,"not deep: +9.62% vs SMA200 (needs < 0) and -0.06% off 52w high (needs <= -10%); not lagging SPY over 3m (+15.46%, needs < 0)",-0.0006473625204594935,0.09619627480575166,0.15458726882311502,0.00821520862696344
+PHO,water,2 not a dip,"not deep: +12.74% vs SMA200 (needs < 0) and +0.00% off 52w high (needs <= -10%); not lagging SPY over 3m (+16.91%, needs < 0)",0.0,0.12738413028360518,0.16913115728775552,0.0
+CIBR,cyber,2 not a dip,"not deep: +28.79% vs SMA200 (needs < 0) and +0.00% off 52w high (needs <= -10%); not lagging SPY over 3m (+23.08%, needs < 0)",0.0,0.2879477287576704,0.23081586743103177,0.0
+HACK,cyber,2 not a dip,"not deep: +39.89% vs SMA200 (needs < 0) and +0.00% off 52w high (needs <= -10%); not lagging SPY over 3m (+34.59%, needs < 0)",0.0,0.3988949698567401,0.345871365973509,0.0
+BUG,cyber,2 not a dip,"not deep: +54.66% vs SMA200 (needs < 0) and +0.00% off 52w high (needs <= -10%); not lagging SPY over 3m (+45.26%, needs < 0)",0.0,0.5466446384004906,0.4526175063094412,0.0
