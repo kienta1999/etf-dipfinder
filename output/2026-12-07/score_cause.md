@@ -1,0 +1,70 @@
+> Run by: Opus (opus) — full panel
+
+# cause — 2026-12-07
+| rank | ETF | score | one-line reason (this lens only) | key source |
+| 1 | UFO | 9 | Pure rotation: Dec 4 sector-wide risk-off, 11 space names down 2%+ with no new company break; RKLB Q3 record rev $268M, backlog $3.57B; −1 for Neutron delay to 2027 (known Oct 14) and stretched multiples | theclosingprint Dec 4; Fool Dec 5 |
+| 2 | ARKX | 9 | Same theme as UFO: Dec 4 broad space selloff, no new thesis break; SpaceX Q3 rev +161% y/y; −1 for Neutron delay and stretched multiples | Fool Dec 5 |
+| 3 | NLR | 8 | Mean-reversion in intact trend: uranium spot ~$90/lb, term $98.50, while miners fell 30–40%; +1 for Vistra 20-yr AWS+Meta nuclear deals Dec 5 (3,809 MW) | Cameco price page Nov 30 (dossier D); wisevoter Dec 5 |
+| 4 | URA | 8 | Same theme as NLR: uranium firm ~$90/lb, hyperscaler nuclear PPAs still being signed Dec 5; Cameco Q3 miss was an operational Key Lake outage, not demand | Cameco price page Nov 30 (dossier D); wisevoter Dec 5 |
+| 5 | URNM | 8 | Same theme as NLR: uranium firm ~$90/lb, hyperscaler nuclear PPAs still being signed Dec 5; Q3 miss operational, not demand | Cameco price page Nov 30 (dossier D); wisevoter Dec 5 |
+| 6 | DRAM | 8 | Memory supercycle intact: >75% of 2027 output committed (Micron Sep 30 call, carried forward); +1 vs semis siblings — drop is pure rotation off strong fundamentals | Micron FQ4 call Sep 30 (dossier D) |
+| 7 | GLD | 8 | Mean-reversion of the Jan $5,595 spike: +1 for WGC Q3 central-bank buying 321t, +42% y/y, record pace while price fell; ETF holdings at record 4,275t | World Gold Council, Nov 3 |
+| 8 | GDXJ | 8 | Same theme as GLD: central-bank buying 321t Q3 (+42% y/y) and strong Q3 miner earnings; the metal's −34% is a rates/dollar headwind, not a demand break | World Gold Council, Nov 3 |
+| 9 | GDX | 8 | Same theme as GLD: central-bank buying 321t Q3 (+42% y/y) and strong Q3 miner earnings; rates/dollar headwind, demand intact | World Gold Council, Nov 3 |
+| 10 | XAR | 8 | Appropriations-timing fear, not demand: +1 for record backlogs — LMT $292B (+27% q/q, book-to-bill 4.0) and RTX $340B (+36% y/y); FY27 trim is vs an aspirational $1.5T request | Lockheed Martin Q3 release Oct 22; Zacks/RTX Q3 |
+| 11 | SLV | 7 | Mean-reversion of the Jan $121.65 squeeze (−62%): 6th straight deficit (35 Moz) still stands, industrial demand only −3%; deficit narrowed and demand −5%, so no +1 | Silver Institute via Fool Dec 4; Metals Focus |
+| 12 | SIL | 7 | Same theme as SLV: Jan squeeze unwinding, 6th straight deficit (35 Moz), industrial demand only −3%; miners fell with the metal, not on a demand break | Silver Institute via Fool Dec 4 |
+| 13 | LIT | 7 | Cyclical oversupply, demand intact: carbonate ~CNY 85,880 Dec 2, basing 5.4% above Nov low; demand growth ~18% vs supply ~15% in 2026; base case CNY 95,000 early 2027 | GFEX via mta-brief Dec 2; price.cloudo3 |
+| 14 | XME | 7 | Crowded-trade unwind, no demand collapse: copper −20% from Sep $6.889 record as funds cut $9.7B of longs in 8 weeks; AI premium deflating, metal still ~$5.5/lb | MINING.COM Nov 30; drilltape |
+| 15 | COPX | 7 | Same theme as XME: copper −20% from Sep record, COPX −15% in 30 days on speculative unwind; no demand collapse, funds de-grossing | MINING.COM Nov 30; COPX read Dec 4 |
+| 16 | PICK | 7 | Same theme as XME: copper −20% from Sep record on speculative unwind; diversified miners, no demand collapse | MINING.COM Nov 30 |
+| 17 | AIPO | 7 | Mean-reversion inside intact trend: OpenAI miss is one company's monetization (WSJ Dec 3, unconfirmed by company, OpenAI pushed back); hyperscaler capex intact | WSJ Dec 3 via Tikr/Fool |
+| 18 | BOTZ | 7 | Same theme as AIPO: Dec 4 AI unwind on OpenAI/Nvidia headlines; capex trend intact, no demand collapse | WSJ Dec 3 via Tikr |
+| 19 | ARKQ | 7 | Same theme as AIPO: Dec 4 AI unwind on OpenAI/Nvidia headlines; capex trend intact, no demand collapse | WSJ Dec 3 via Tikr |
+| 20 | ROBO | 7 | Same theme as AIPO: Dec 4 AI unwind on OpenAI/Nvidia headlines; capex trend intact, no demand collapse | WSJ Dec 3 via Tikr |
+| 21 | BAI | 7 | Same theme as AIPO: Dec 4 AI unwind on OpenAI/Nvidia headlines; capex trend intact, no demand collapse | WSJ Dec 3 via Tikr |
+| 22 | QTUM | 7 | Same theme as AIPO: Dec 4 AI unwind on OpenAI/Nvidia headlines; capex trend intact, no demand collapse | WSJ Dec 3 via Tikr |
+| 23 | AIQ | 7 | Same theme as AIPO: Dec 4 AI unwind on OpenAI/Nvidia headlines; capex trend intact, no demand collapse | WSJ Dec 3 via Tikr |
+| 24 | DTCR | 7 | Real but temporary headwind, demand unchanged: Texas moratorium pledge covers NEW approvals only, permitted projects proceed; compute demand structurally growing | Texas Tribune/CNN Nov 5 (dossier D) |
+| 25 | PSI | 7 | Mean-reversion inside intact trend: NVDA FQ3 rev $115.8B (+103% y/y), Jan-qtr guide $130B; 10-Q delay is a controls/governance issue, not demand | Nvidia FQ3 (Tikr Dec 4); SEC NT 10-Q Dec 4 (dossier D) |
+| 26 | SMH | 7 | Same theme as PSI: NVDA FQ3 rev +103% y/y, guide $130B; Broadcom guided Q4 rev ~$34.8B, AI semis $21.7B; Dec 4 drop is repricing, not demand collapse | Nvidia FQ3 (Tikr Dec 4); Broadcom Nov 9 (dossier D) |
+| 27 | XSD | 7 | Same theme as PSI: chip demand intact (NVDA +103% y/y, Broadcom guide ~$34.8B); Dec 4 drop is repricing, not demand collapse | Nvidia FQ3 (Tikr Dec 4) |
+| 28 | SOXX | 7 | Same theme as PSI: chip demand intact (NVDA +103% y/y, Broadcom guide ~$34.8B); Dec 4 drop is repricing, not demand collapse | Nvidia FQ3 (Tikr Dec 4) |
+| 29 | AMLP | 7 | Fee-based midstream, insulated from crude price: drop is sympathy with oil, not fundamentals; differs from OIH/XOP/FCG (6) on the 2027 surplus call | IEA Nov report via arbatcapital |
+| 30 | KBWB | 7 | Rotation into cyber, not a bank break: Dec 3 selloff on NSA encryption warning (KBW −1.65%, BAC −2.08%, JPM −1.29%), no company-specific news, no solvency event | skncbba Dec 3; kalkine Dec 4 |
+| 31 | KRE | 7 | Same theme as KBWB: Dec 3 encryption-warning rotation; First Brands is a stale Oct overhang (Zions $60M provision, WAL suit), losses absorbable, not systemic | skncbba Dec 3; ainvest Oct 2025 |
+| 32 | KBE | 7 | Same theme as KBWB: Dec 3 encryption-warning rotation, no company-specific news, no solvency event | skncbba Dec 3 |
+| 33 | REMX | 6 | Real but temporary headwind: Bloomberg Dec 4 Pentagon waivers (urgent cases, case-by-case, up to 2 yrs) soften the Jan 1 ban's scarcity bite; −1 from 7 because the waiver targets the thesis mechanism, though the ban stands and demand is unchanged | Bloomberg Dec 4 via mining.com |
+| 34 | OIH | 6 | War-premium mean-reversion plus a real surplus call: WTI −19.6% in Nov (biggest monthly fall since Mar 2020); IEA sees 2027 supply +6.6 vs demand +2 mbd, OPEC+ deferred quotas to Jun 2027; −1 from 7 for the surplus overhang | arbatcapital Nov 30; stockanaliz Dec 1 |
+| 35 | XOP | 6 | Same theme as OIH: WTI −19.6% in Nov on recovering Gulf supply and a 2027 surplus outlook; oil still ~$84, no demand collapse | arbatcapital Nov 30 |
+| 36 | FCG | 6 | Same theme as OIH: WTI −19.6% in Nov on recovering Gulf supply and a 2027 surplus outlook; oil still ~$84, no demand collapse | arbatcapital Nov 30 |
+| 37 | IBIT | 5 | Sentiment/fear, no thesis change established: NSA Dec 2 advisory named no breach and no immediate threat; BTC −61% from Oct record is a tail-risk repricing, and Core devs will draft quantum-resistant proposals by end-Jan 2027 | NSA Dec 2 via Investopedia Dec 4; Fool Dec 4 |
+| 38 | ETHA | 5 | Same theme as IBIT: quantum fear with no demonstrated attack, no immediate threat per NSA; ETH fell with BTC on the same headline | NSA Dec 2 via Investopedia Dec 4 |
+| 39 | VNM | 5 | Sentiment/fear, outcome two-way: USTR 301 proposes up to 35% (20% with a deal) — a proposal only, comments due Jan 5, hearings Jan 25, 2027; FTSE tranche 2 (Mar 22, 2027) intact | ustr.gov Nov 25 (dossier D) |
+| 40 | WGMI | 4 | Miner economics genuinely impaired by BTC −61% from Oct record (Strategy paper loss >$20B), but the quantum trigger is unproven fear, not a demonstrated break; +1 from 3 | blockchainacademics Dec 4; Investopedia Dec 4 |
+| 41 | BLOK | 4 | Same theme as WGMI: BTC −61% impairs miner/exchange earnings directly, but the quantum trigger is unproven fear, not a demonstrated break; +1 from 3 | blockchainacademics Dec 4 |
+| 42 | KWEB | 4 | Real earnings/cash-flow impairment, not a demand collapse: Tencent Q3 rev missed (RMB207.3B vs 210.8B cons.), FCF −RMB69.1B on AI capex, US chip curbs a near-term drag; +1 from 3 as core games/ads still grew | Tencent Q3 release Nov 18 |
+| 43 | FXI | 4 | Same theme as KWEB: Tencent Q3 miss + FCF −RMB69.1B, chip curbs, USTR 301 up to 20% proposal; core China demand intact, tariff is a proposal with a deal path | Tencent Q3 release Nov 18; ustr.gov Nov 25 (dossier D) |
+| 44 | ARGT | 4 | Real earnings impairment, not a demand collapse: Q3 bank profits collapsed (BBVA −57.7% q/q, Banco Macro −64% q/q, NIM compression) plus $4.4bn Jan 9, 2027 bond payment weighing; +1 from 3 as the reform thesis and coupon are still live | koalagains Dec 1; devevil Dec 1 |
+| 45 | ICLN | 4 | Same US policy repeal as PBW, but +1 from 3: global diversification plus hydro/geothermal credits intact through 2033 blunt the OBBBA 45Y/48E phaseout | Deloitte 2026 outlook; Rhodium Oct 15 |
+| 46 | TAN | 3 | Fundamental impairment that may be permanent (veto line): OBBBA phases out 45Y/48E solar credits, residential credit ended after 2025; US clean investment −22% y/y in Q3, 4th straight quarterly decline | Rhodium/MIT via oilprice Dec 2026; Deloitte 2026 outlook |
+| 47 | PBW | 3 | Same as TAN: US small-cap clean most exposed to the OBBBA credit phaseout and the cost-of-capital problem; ICLN −13.5% YTD through Nov 25 shows the same financing headwind | Rhodium/MIT via oilprice Dec 2026 |
+
+Top-3 notes:
+- **UFO (9):** The Dec 4 drop was a sector-wide sentiment move — 11 space names fell 2%+ by 10:15 AM ET, led by ASTS −9.9% and RKLB −5.9% (theclosingprint, Dec 4) — with no new company-specific break. The businesses underneath are growing: Rocket Lab posted record Q3 revenue of $268M (+73% y/y) with a $3.57B backlog, and SpaceX Q3 revenue rose 161% y/y (Fool, Dec 5).
+- **ARKX (9):** Same theme as UFO, same load-bearing fact: the Dec 4 space selloff was broad risk-off, not a thesis event, and the underlying demand picture (record launch backlogs, ASTS expecting revenue to more than triple to $561M in 2027) is unchanged. I dock one point from the pure-rotation band because RKLB's Neutron debut slipped to 2027 (disclosed Oct 14) and valuations were stretched (ASTS ~83x sales).
+- **NLR (8):** Uranium held ~$90/lb spot ($89.78 Nov 30) and $98.50 long-term (Cameco price page, carried forward in dossier D) while the miners fell 30–40% — the commodity did not confirm the equity drop. Demand is still being contracted at scale: Vistra signed 20-year nuclear power deals with AWS and Meta on Dec 5, 2026 covering up to 3,809 MW (wisevoter, Dec 5), on top of Google's 3.6 GW Constellation deal.
+
+Disagreements with the dossier's first-pass memo:
+- Rare-earth: memo says "unclear/break-leaning"; I score 6, not a break — the Dec 4 Bloomberg waiver reports are narrow (urgent cases, case-by-case, up to 2 years, exhaustive-efforts test) and the Jan 1 DFARS ban stands (dossier D, carried forward); waivers soften timing, not the thesis.
+- Silver: memo calls it "rotation" — I agree on the band (7), but the thesis is weaker than the headline "sixth straight deficit" suggests: the 2026 deficit narrowed to 35 Moz (from 54 Moz) and total demand fell 5% (Silver Institute via Fool, Dec 4).
+- Lithium: memo says "break-leaning"; I score 7 — carbonate ~CNY 85,880 on Dec 2 is basing 5.4% above its Nov 26 low, demand growth ~18% vs supply ~15% in 2026, base case CNY 95,000 early 2027; the oversupply is cyclical, not a demand break.
+- Solar/clean: memo says "break-leaning" — I agree and place TAN and PBW at the veto line (3): the OBBBA 45Y/48E phaseout is a genuine policy repeal and Q3 US clean investment fell 22% y/y, the fourth straight quarterly decline (Rhodium/MIT). ICLN is 4, not 3, for global diversification and intact hydro/geothermal credits.
+- China: memo says "break-leaning"; I score 4, not 3 — Tencent's Q3 miss (RMB207.3B vs 210.8B consensus) and FCF of −RMB69.1B are real, but revenue still grew 8% and the USTR 301 action is a proposal (comments due Jan 5, hearings Jan 25, 2027), not an enacted tariff.
+- Argentina: memo says "unclear" with "no headline cause in the data"; I found the cause — Q3 bank earnings collapsed (BBVA net profit −57.7% q/q, Banco Macro −64% q/q) and the $4.4bn Jan 9, 2027 bond payment is weighing on sentiment (Dec 1 reports); score 4.
+- Crypto: memo says "break-leaning... the thesis is what is being repriced"; I score spot 5 — the NSA Dec 2 advisory named no breach and stated no immediate threat, and Bitcoin Core will draft quantum-resistant proposals by end-Jan 2027, so the move is fear, not a demonstrated break. Crypto-equity is 4 because BTC −61% directly impairs miner economics.
+- Oil/gas: memo says "rotation"; I score 6, not 7 — WTI fell 19.6% in November, its biggest monthly loss since March 2020, on a real 2027 surplus outlook (IEA: supply +6.6 vs demand +2 mbd) and OPEC+ deferring 2027 quotas to June 2027. AMLP is 7 as fee-based midstream.
+- Nuclear: memo says "rotation" — I agree and lift to 8 on the Dec 5 Vistra/AWS/Meta 20-year deals (3,809 MW) plus uranium holding ~$90/lb.
+- Gold: memo says "rotation" — I agree and lift to 8 on WGC Q3 central-bank buying of 321t (+42% y/y, strongest since 2024) while the price fell.
+- Defense: memo says "rotation" — I agree and lift to 8 on record backlogs (LMT $292B, +27% q/q, book-to-bill 4.0; RTX $340B, +36% y/y).
+- AI/robot and semis: memo says "rotation" — I agree at 7; the WSJ Dec 3 OpenAI report (~$50B annualized, ~20% below internal Q4 target) is unconfirmed by the company and OpenAI pushed back, while Nvidia's own FQ3 revenue was $115.8B (+103% y/y) with a $130B Jan-quarter guide.
