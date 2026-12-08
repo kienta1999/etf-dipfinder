@@ -1,0 +1,47 @@
+,theme,bucket,why
+XSD,semis,buy,"buy: cause 8 >= 7, stabilizing, R/R 2.19 >= 1.3, #1 in theme"
+PSI,semis,alt,"qualifies, but theme #2 behind XSD (one buy per theme)"
+SOXX,semis,alt,"qualifies, but theme #3 behind XSD (one buy per theme)"
+SMH,semis,alt,"qualifies, but theme #4 behind XSD (one buy per theme)"
+NLR,nuclear,buy,"buy: cause 9 >= 7, stabilizing, R/R 5.53 >= 1.3, #1 in theme"
+XAR,defense-us,buy,"buy: cause 8 >= 7, stabilizing, R/R 2.13 >= 1.3, #1 in theme"
+BAI,ai/robot,buy,"buy: cause 8 >= 7, stabilizing, R/R 2.07 >= 1.3, #1 in theme"
+AIQ,ai/robot,alt,"qualifies, but theme #2 behind BAI (one buy per theme)"
+DTCR,reit,buy,"buy: cause 7 >= 7, stabilizing, R/R 2.90 >= 1.3, #1 in theme"
+ROBO,ai/robot,alt,"qualifies, but theme #3 behind BAI (one buy per theme)"
+URNM,nuclear,alt,"qualifies, but theme #2 behind NLR (one buy per theme)"
+QTUM,ai/robot,alt,"qualifies, but theme #4 behind BAI (one buy per theme)"
+URA,nuclear,alt,"qualifies, but theme #3 behind NLR (one buy per theme)"
+COPX,base-metals,buy,"buy: cause 8 >= 7, stabilizing, R/R 2.67 >= 1.3, #1 in theme"
+BOTZ,ai/robot,alt,"qualifies, but theme #5 behind BAI (one buy per theme)"
+ARKQ,ai/robot,alt,"qualifies, but theme #6 behind BAI (one buy per theme)"
+AIPO,ai/robot,alt,"qualifies, but theme #7 behind BAI (one buy per theme)"
+PICK,base-metals,alt,"qualifies, but theme #2 behind COPX (one buy per theme)"
+REMX,rare-earth,watch,watch: cause 6 < 7
+AMLP,oil/gas,buy,"buy: cause 9 >= 7, stabilizing, R/R 1.62 >= 1.3, #1 in theme"
+GLD,gold,buy,"buy: cause 9 >= 7, stabilizing, R/R 3.87 >= 1.3, #1 in theme"
+XOP,oil/gas,alt,"qualifies, but theme #2 behind AMLP (one buy per theme)"
+XME,base-metals,alt,"qualifies, but theme #3 behind COPX (one buy per theme)"
+GDX,gold,alt,"qualifies, but theme #2 behind GLD (one buy per theme)"
+UFO,space,buy,"buy: cause 7 >= 7, stabilizing, R/R 4.59 >= 1.3, #1 in theme"
+SLV,silver,buy,"buy: cause 8 >= 7, stabilizing, R/R 7.98 >= 1.3, #1 in theme"
+GDXJ,gold,alt,"qualifies, but theme #3 behind GLD (one buy per theme)"
+DRAM,semis,alt,"qualifies, but theme #5 behind XSD (one buy per theme)"
+EWY,korea,buy,"buy: cause 8 >= 7, stabilizing, R/R 1.90 >= 1.3, #1 in theme"
+ARKX,space,alt,"qualifies, but theme #2 behind UFO (one buy per theme)"
+OIH,oil/gas,alt,"qualifies, but theme #3 behind AMLP (one buy per theme)"
+ICLN,clean,watch,watch: cause 5 < 7
+SIL,silver,alt,"qualifies, but theme #2 behind SLV (one buy per theme)"
+FCG,oil/gas,watch,watch: thin: R/R 1.26 < 1.3
+USO,oil/gas,watch,watch: no catalyst >= 7 (catalyst 6) and not stabilizing
+VNM,vietnam,watch,watch: cause 5 < 7
+FXI,china,watch,watch: cause 5 < 7
+LIT,lithium,watch,watch: cause 4 < 7
+KWEB,china,watch,watch: cause 5 < 7
+PBW,clean,watch,watch: cause 4 < 7
+TAN,solar,avoid,cause veto: cause 3 <= 3
+IBIT,crypto-spot,watch,watch: cause 5 < 7; no catalyst >= 7 (catalyst 2) and not stabilizing
+ETHA,crypto-spot,watch,watch: cause 5 < 7; no catalyst >= 7 (catalyst 2) and not stabilizing
+ARGT,argentina,watch,watch: cause 4 < 7
+BLOK,crypto-equity,watch,watch: cause 4 < 7
+WGMI,crypto-equity,avoid,cause veto: cause 3 <= 3
