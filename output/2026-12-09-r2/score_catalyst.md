@@ -83,3 +83,22 @@ Disagreements with the dossier's first-pass memo:
 - Rare-earth: I agree the Dec 7 waiver report cuts against the Jan 1, 2027 DFARS rule. It dilutes the date to band 8 but does not contradict it, because the waiver route is in the clause itself.
 
 Searches used: 12 web searches and 2 primary-source fetches (opec.org and acquisition.gov), 14 in total. Section D dates were carried forward, not re-searched.
+
+## Appendix (orchestrator, added after the audit; no scores changed): live ledger rows by match keyword
+
+The ballot above scored every live log/catalysts.md row for a candidate theme by its event and date, not by the ledger's match keyword, which check_memo.py 5b looks for. Mapping, each to the ballot row(s) that already used it:
+- 12-11: XAR, FY27 CR (Div. A, P.L. 119-103) expires Dec 11, 2026 (floor 7)
+- bond: ARGT, Globales semiannual payment Jan 9, 2027
+- Cameco-FY, Cameco-Q4-Feb12: URA, URNM, NLR, Cameco Q4/FY26 results Feb 12, 2027
+- No58-2026, No59-2026: REMX, MOFCOM/GACC suspensions to Jan 10, 2027 (No. 58) and Jan 27, 2027 (No. 59), scored two-way
+- CES-2027: AIQ, CES Jan 6, 2027
+- AMD-CES: PSI, AMD CES keynote Jan 5, 2027
+- 301-excess-capacity: KWEB, FXI, Section 301 hearings from Jan 25, 2027
+- USTR-301-Vietnam: VNM, proposed up-to-35% Section 301 tariff, hearings from Jan 25, 2027
+- Tesla-FSD-Dec15, TCMV-Dec15: all ai/robot rows, TCMV Tesla Assisted Driving vote Dec 15, 2026 (floor 7)
+- China-robots-Dec29: BOTZ, ROBO, MOFCOM/GAC No. 63 robot export licensing from Dec 29, 2026
+- AVGO-Q4FY26-Dec9, Micron-Q1FY27-Dec17: all semis rows, Broadcom Dec 9 and Micron Dec 17, 2026 (floor 7)
+- ERCOT-audit-Dec10, Hinojosa-Jan19: DTCR, ERCOT audit Dec 10, 2026 and the moratorium pledge from Jan 19, 2027 (floor 7)
+- OPEC-Jun6-2027: USO, XOP, OIH, AMLP, FCG, OPEC+ ministerial Jun 6, 2027
+- SpaceX-lockup-Mar18-2027, SpaceX-lockup-May17-2027, SpaceX-lockup-Jun12-2027: UFO, ARKX, lock-up tranches listed under "New dated events found" (supply overhang, not a trigger)
+- Cu232-refined-Jan1-2027 and CR-Mar19-2027 were added by this run's verifier as CONDITIONAL and moved to the ledger's Disputed table by the orchestrator, so they set no floor. The ballot scored them as not-ordered (COPX band 4 +1) and not-enacted (GRID/XAR two-way).
