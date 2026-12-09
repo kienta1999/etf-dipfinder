@@ -1,0 +1,47 @@
+,theme,bucket,why
+GRID,grid/infra,buy,"buy: cause 7 >= 7, stabilizing, R/R 1.82 >= 1.3, #1 in theme"
+PSI,semis,watch,watch: cause 6 < 7
+SOXX,semis,watch,watch: cause 6 < 7
+XSD,semis,watch,watch: cause 6 < 7
+SMH,semis,watch,watch: cause 6 < 7
+GLD,gold,buy,"buy: cause 8 >= 7, stabilizing, R/R 3.95 >= 1.3, #1 in theme"
+XAR,defense-us,watch,watch: cause 6 < 7
+AIQ,ai/robot,watch,watch: cause 6 < 7
+GDXJ,gold,alt,"qualifies, but theme #2 behind GLD (one buy per theme)"
+NLR,nuclear,buy,"buy: cause 7 >= 7, stabilizing, R/R 5.53 >= 1.3, #1 in theme"
+COPX,base-metals,buy,"buy: cause 7 >= 7, stabilizing, R/R 2.64 >= 1.3, #1 in theme"
+URNM,nuclear,alt,"qualifies, but theme #2 behind NLR (one buy per theme)"
+SLV,silver,buy,"buy: cause 7 >= 7, stabilizing, R/R 8.06 >= 1.3, #1 in theme"
+GDX,gold,alt,"qualifies, but theme #3 behind GLD (one buy per theme)"
+BAI,ai/robot,watch,watch: cause 5 < 7
+DTCR,reit,watch,watch: cause 6 < 7
+XOP,oil/gas,buy,"buy: cause 7 >= 7, stabilizing, R/R 1.55 >= 1.3, #1 in theme"
+URA,nuclear,alt,"qualifies, but theme #3 behind NLR (one buy per theme)"
+ROBO,ai/robot,watch,watch: cause 5 < 7
+UFO,space,buy,"buy: cause 8 >= 7, stabilizing, R/R 4.43 >= 1.3, #1 in theme"
+PICK,base-metals,alt,"qualifies, but theme #2 behind COPX (one buy per theme)"
+REMX,rare-earth,watch,watch: cause 6 < 7
+AIPO,ai/robot,watch,watch: cause 5 < 7
+BOTZ,ai/robot,watch,watch: cause 5 < 7
+AMLP,oil/gas,alt,"qualifies, but theme #2 behind XOP (one buy per theme)"
+QTUM,ai/robot,watch,watch: cause 5 < 7
+ARKX,space,alt,"qualifies, but theme #2 behind UFO (one buy per theme)"
+ARKQ,ai/robot,watch,watch: cause 5 < 7
+DRAM,semis,watch,watch: cause 6 < 7
+XME,base-metals,alt,"qualifies, but theme #3 behind COPX (one buy per theme)"
+OIH,oil/gas,alt,"qualifies, but theme #3 behind XOP (one buy per theme)"
+SIL,silver,alt,"qualifies, but theme #2 behind SLV (one buy per theme)"
+ICLN,clean,watch,watch: cause 5 < 7
+KWEB,china,watch,watch: cause 5 < 7
+LIT,lithium,watch,watch: cause 5 < 7
+VNM,vietnam,watch,watch: cause 5 < 7
+FCG,oil/gas,watch,watch: thin: R/R 1.22 < 1.3
+FXI,china,watch,watch: cause 5 < 7; no catalyst >= 7 (catalyst 6) and not stabilizing
+IBIT,crypto-spot,watch,watch: cause 5 < 7; no catalyst >= 7 (catalyst 4) and not stabilizing
+USO,oil/gas,watch,watch: thin: R/R 1.28 < 1.3
+TAN,solar,avoid,cause veto: cause 3 <= 3
+ARGT,argentina,watch,watch: cause 5 < 7
+PBW,clean,watch,watch: cause 4 < 7
+ETHA,crypto-spot,watch,watch: cause 5 < 7; no catalyst >= 7 (catalyst 5) and not stabilizing
+BLOK,crypto-equity,watch,watch: cause 5 < 7; no catalyst >= 7 (catalyst 4) and not stabilizing
+WGMI,crypto-equity,watch,watch: cause 4 < 7; no catalyst >= 7 (catalyst 4) and not stabilizing
