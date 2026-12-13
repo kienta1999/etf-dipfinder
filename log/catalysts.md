@@ -447,6 +447,10 @@ verifiers had quoted the date from Cameco's own Q2 release. `check_memo.py` now 
 | ai/robot | Nscale-pause-Dec10 | Nscale paused construction of Monarch Compute Campus, West Virginia, Dec 9-10, 2026, managed ramp-down while project financing is addressed; Anthropic commitment up to about USD 44.6-45bn, walk-away right if financing or delivery deadlines missed; company targets financing close and restart in Q1 2027, FT reported a February deadline; Nvidia guarantee in talks, no terms finalized (history row, no floor) | 2026-12-10 | WSJ and Bloomberg via Morningstar Dec 9-10, 2026; TechCrunch Dec 10, 2026 | 2026-12-12 |
 
 
+| macro | CPI-Jan13-2027 | BLS December 2026 CPI release, 8:30 a.m. ET (symmetric timing print, no floor; Nov 2026 CPI was +3.7pct y/y, -0.1pct m/m SA, core +2.9pct y/y) | 2027-01-13 | BLS USDL-26-1764 (Dec 10, 2026): 'The Consumer Price Index news release for December 2026 is scheduled to be published on Wednesday, January 13, 2027, at 8:30 a.m. (ET)' | 2026-12-13 |
+| china | Trump-truce-Dec10 | Trump told reporters Dec 10, 2026 the US-China trade truce expiring Jan 10, 2027 would be extended ('We will extend it, yeah, and we will do better'); statement only, no formal extension instrument published as of Dec 13, so Jan 10, 2027 remains the operative expiry (history row, no floor) | 2026-12-10 | BusinessWorldAsia Dec 10-11, 2026 reporting White House remarks; China Customs Nov data Dec 8, 2026 via Reuters (exports +30.2pct y/y, Jan-Nov surplus USD 1.16tn) | 2026-12-13 |
+| macro | gold-Dec11 | Spot gold about USD 3,721-3,732/oz and silver about USD 43.4-44.1/oz on Dec 11, 2026, rebounding from the Dec 10 post-FOMC rout, about a third below the January record; WGC Q3 2026 central-bank buying 321t (about 120t reported, rest modelled) (history row, no floor) | 2026-12-11 | USA Today spot data via AInvest Dec 11-12, 2026; Finnhub XAU/USD Dec 11 close USD 3,732; World Gold Council Q3 2026 via MetalsDaily Nov 3, 2026 | 2026-12-13 |
+
 ## Disputed
 
 Dates that sources contradict each other on. Not confirmed, so `carry_forward.py` prints them apart from the
