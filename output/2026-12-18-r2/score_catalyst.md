@@ -16,7 +16,7 @@
 | 10 | ARKQ | 8 | band 8 (floor 7): same as BOTZ | as BOTZ (section D) |
 | 11 | AIQ | 8 | band 8 (floor 7): same as BOTZ. AI-platform holdings also tie to the Micron FQ2 guide of $68.0bn (Dec 17), which reads through to AI demand | as BOTZ; investors.micron.com Dec 17, 2026 |
 | 12 | BAI | 8 | band 8 (floor 7): same as BOTZ | as BOTZ (section D) |
-| 13 | AIPO | 7 | band 8 −1 (floor 7): GTC and CES as BOTZ, but the fund's AI-power exposure hinges on neocloud financing (the Nscale/Nvidia backstop), and no dated event resolves that | as BOTZ (section D) |
+| 13 | AIPO | 7 | band 8 −1 (floor 7): GTC and CES as BOTZ, but the fund's AI-power exposure hinges on neocloud financing (the Nscale/Nvidia backstop), and the financing outcome itself has no calendar date | as BOTZ (section D) |
 | 14 | QTUM | 7 | band 8 −1 (floor 7): GTC March 2027 as BOTZ, but quantum names are less directly tied to the robotics/AI launch showcase | as BOTZ (section D) |
 | 15 | SMH | 7 | band 8 −1 (floor 7): AMD's CES 2027 presentation is Jan 5, 2027, 10:00 PT (company-confirmed, 18 days out), but no products are named. NEW: Micron FQ1-27 (Dec 17) beat, with revenue $63.61bn vs the $61.5bn guide, FQ2 guide $68.0bn and a $36bn buyback increase, yet shares slipped after hours. The biggest near date has passed without reversing the flow | AMD/Jack Huynh Nov 17 (section D); investors.micron.com Dec 17, 2026 (fetched) |
 | 16 | SOXX | 7 | band 8 −1 (floor 7): same as SMH | as SMH |
@@ -36,8 +36,8 @@
 | 30 | URA | 6 | band 6: Cameco Q4/FY2026 results are planned before the open on Feb 12, 2027 (company-planned in its Oct 30 release, SEC 6-K). An earnings print cuts both ways after the Q3 miss. No uranium-policy date (Sec 232 outcome, Russian-ban milestone) was found inside 3 months | Cameco Q3 release Oct 30, 2026 / SEC 6-K ex-99.1 (section D) |
 | 31 | URNM | 6 | band 6: same as URA | as URA (section D) |
 | 32 | NLR | 6 | band 6: Cameco Feb 12, 2027 as URA. NLR's CEG/PEG (~20%) are exposed to the PJM 2029/30 capacity auction results on Dec 22, 2026 (pjm.com), but a cap-level clear is expected, so there is no lift | as URA; pjm.com RPM schedule (section D, utilities row) |
-| 33 | EWY | 6 | band 6: the USTR Sec 301 hearings on Jan 25, 2027 (Korea up to 15%) are two-way. Samsung's Q4 preliminary in early January is on cadence (unconfirmed), and Samsung says its board will finalise the next shareholder-return policy in late January 2027 (month only; could not fetch the primary page) | ustr.gov Nov 25, 2026 (section D); Samsung Q3-2026 release via search snippet, unverified |
-| 34 | IBIT | 5 | band 4 +1: nine Bitcoin Core devs pledged post-quantum signature BIP drafts by end-Jan 2027 (backed Dec 7 by the Bitcoin Security Consortium). This is a mildly one-sided overhang-removal date, but it brings drafts, not activation. The CLARITY Act has no floor date (unverified) | CoinDesk Dec 3, 2026 (section D) |
+| 33 | EWY | 6 | band 6: the USTR Sec 301 hearings on Jan 25, 2027 (Korea up to 15%) are two-way. Samsung's Q4 preliminary in early January is on cadence (date pending from Samsung), and Samsung says its board will finalise the next shareholder-return policy in late January 2027 (month only; primary page timed out) | ustr.gov Nov 25, 2026 (section D); Samsung Q3-2026 release via search snippet (secondary) |
+| 34 | IBIT | 5 | band 4 +1: nine Bitcoin Core devs pledged post-quantum signature BIP drafts by end-Jan 2027 (backed Dec 7 by the Bitcoin Security Consortium). This is a mildly one-sided overhang-removal date, but it brings drafts, not activation. The CLARITY Act has no scheduled floor vote (ledger PQ-BIPs-Jan27 row scored as-is) | CoinDesk Dec 3, 2026 (section D) |
 | 35 | OIH | 5 | band 6 −1: the 43rd OPEC+ Ministerial on Jun 6, 2027 (or earlier) sets 2027 quotas (opec.org), which is two-way, and the IEA's 2027-surplus warning skews it bearish. Iran-war tanker headlines are undated | opec.org press statement Nov 29, 2026 (section D) |
 | 36 | XOP | 5 | band 6 −1: same as OIH | as OIH (section D) |
 | 37 | FCG | 5 | band 6 −1: same as OIH. Gas also depends on undated winter weather | as OIH (section D) |
@@ -46,7 +46,7 @@
 | 40 | ICLN | 4 | band 4: Q4 utility/renewable prints in February are expected on cadence, with no confirmed date. COP31 ended Nov 22 without a cover decision, and no Treasury FEOC final-rule date was found (unverified) | ledger COP31 row; search Dec 18, no dated item |
 | 41 | TAN | 4 | band 4: Solar IV AD/CVD orders are done (Nov 2). The placed-in-service deadline of Dec 31, 2027 is a statute, not a near flow trigger, and no FEOC final-rule date was found (unverified) | ledger Solar IV rows; projectfinance.law (OBBB timing) |
 | 42 | BLOK | 4 | band 4: crypto-exchange/fintech holdings have only cadence prints. The GENIUS Act activates by Jan 18, 2027 (statutory, secondary-sourced, indirect) (unverified) | cryptoslate (GENIUS Jan 18, 2027) |
-| 43 | ETHA | 4 | band 4: the post-quantum BIP pledge is Bitcoin-specific. No dated Ethereum upgrade or ETF event was found; 10-11 straight outflow weeks continue (unverified) | dossier C; search Dec 18 |
+| 43 | ETHA | 4 | band 4: the post-quantum BIP pledge is Bitcoin-specific. the ledger's PQ-BIPs-Jan27 row applies to Bitcoin only and the search turned up no Ethereum-specific calendar event; 10-11 straight outflow weeks continue | dossier C; search Dec 18 |
 | 44 | ARKX | 4 | band 4: no flow-reversing date. Rocket Lab's Neutron debut slipped into 2027 (undated), and the ASTS BlueBird launch date is Disputed | ledger RKLB-Q3 row; Disputed table |
 | 45 | UFO | 3 | band 4 −1: the only confirmed dates are negative supply events. The SpaceX lock-up releases on Mar 18 (176M shares), May 17 and Jun 12, 2027 (Musk, 6.4bn) hit UFO's top holding (SPCX 14.74%) | SEC 424B4 acc. 0001628280-26-042639 (section D) |
 | 46 | PBW | 3 | band 4 −1: same cadence-only picture as ICLN, but this fund is unprofitable small caps whose nearest dated driver is the symmetric FOMC on Jan 27, 2027, which can't lift the band (unverified) | federalreserve.gov Nov 12, 2026 (section D) |
@@ -64,3 +64,20 @@ Disagreements with the dossier's first-pass memo:
 - **Rare-earth:** the memo says the export-control suspension "removes scarcity premium". The binding near date is DFARS on Jan 1, 2027, which is one-sided for ex-China magnet supply, even after the waiver guidance and the MOFCOM No. 59 extension to Jan 27.
 - **Clean/solar:** the memo calls the search "thin — challenge". I confirm that no dated policy trigger was found (no FEOC final-rule date; COP31 failed), so these funds stay at band 4 or below.
 - **Space:** I agree the lock-ups are overhang. Because the only confirmed dates are negative supply events, UFO scores below ARKX.
+
+Ledger keyword appendix (added by the orchestrator for check_memo 5b; no score changed): the ballot scored every live log/catalysts.md row for its themes. Keyword → where it is scored:
+- GTC / GTC-keynote-Mar15 / CES-2027 / China-robots-Dec29 → ai/robot rows (BOTZ…QTUM, AIPO)
+- AMD-CES → semis rows (SMH, SOXX, XSD, PSI, DRAM)
+- DFARS / truce / No58-2026 / No59-2026 → REMX
+- truce / 301-excess-capacity → KWEB, FXI; truce → LIT
+- bond → ARGT
+- FTSE / USTR-301-Vietnam → VNM
+- 301-Korea → EWY
+- Cameco-FY / Cameco-Q4-Feb12 → URA, URNM, NLR
+- Hinojosa-Jan19 → DTCR
+- OPEC-Jun6-2027 → OIH, XOP, FCG, USO, AMLP
+- SpaceX-lockup-Mar18-2027 / SpaceX-lockup-May17-2027 / SpaceX-lockup-Jun12-2027 → UFO, ARKX
+- PQ-BIPs-Jan27 → IBIT, ETHA
+- index rebalance → GLD, GDX, GDXJ (gold) and XME, COPX, PICK (base-metals)
+- BCOM-2027-silver → SLV, SIL
+- JPM-Q4-2026 / capital-rules-2028 → KRE, KBWB, KBE
