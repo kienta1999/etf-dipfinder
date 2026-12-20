@@ -475,6 +475,9 @@ verifiers had quoted the date from Cameco's own Q2 release. `check_memo.py` now 
 | semis | Broadcom-FY27AI-Dec9 | Broadcom raised FY27 AI semiconductor revenue guidance to USD 125bn from USD 115bn on Dec 9, 2026 earnings call; Q4 FY26 AI revenue USD 22.3bn (+245 percent y/y), Q1 FY27 AI guide USD 26.0bn (history row, no floor) | 2026-12-09 | Broadcom Q4 FY2026 release and earnings call Dec 9, 2026, CEO Hock Tan quoted in Dec 9-10, 2026 call summaries | 2026-12-19 |
 | reit | DTCR-holdings-Dec18 | DTCR issuer holdings Dec 18, 2026: 25 holdings, American Tower 15.93 percent, Equinix 14.00 percent, Digital Realty 13.34 percent, top-ten about 77 percent - corrects stale May 2026 N-PORT weights (top-ten 66.2 percent) used in some ballots (history row, no floor) | 2026-12-18 | Global X DTCR fund page holdings as of Dec 18, 2026; stockanalysis Dec 17, 2026 | 2026-12-19 |
 
+| ai/robot | IFR-WR2026-Sep24 | IFR World Robotics 2026 published Sep 24, 2026: industrial robot installations record 603,307 units in 2025 (+11 percent), forecast 655,000 in 2026 and 806,000 in 2029, operational stock 5,079,078 (history row, no floor) | 2026-09-24 | IFR World Robotics 2026 executive summary, ifr.org, Sep 24, 2026 | 2026-12-20 |
+| reit | CBRE-vacancy-H1-2026 | CBRE North America Data Center Trends H1 2026 released Aug 27, 2026: primary-market vacancy record-low 1.4 percent, record 7,481 MW under construction, over 80 percent preleased, under 1,500 MW available for pre-leasing (history row, no floor) | 2026-08-27 | CBRE press release Aug 27, 2026 (cbre.com) | 2026-12-20 |
+
 ## Disputed
 
 Dates that sources contradict each other on. Not confirmed, so `carry_forward.py` prints them apart from the
