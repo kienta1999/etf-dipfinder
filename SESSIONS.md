@@ -920,3 +920,6 @@ Full panel by Claude Opus 5.5 (claude-opus-5-5) (scan as of the 2026-12-23 close
 
 ## 2026-12-24-r2 — etf-dip-pick panel
 Full panel (never lite), scan as of 2026-12-23 close, 44 candidates / 20 themes. Buys DTCR, GLD, COPX, URNM; core none; alt URA, NLR, DRAM; avoid WGMI. Verifier kept all buys, no demotions. Model Muse Spark (unknown), full panel, not Avocado 5.16.
+
+## 2026-12-24-r3 — etf-dip-pick-lite
+Lite, Claude Opus 5.5 (claude-opus-5-5), scan as of 2026-12-23 close, 44 candidates / 20 themes, 23 searches. Buy NLR; core none; alt URNM, URA; avoid none. Spot-check demoted PICK (and COPX/XME) to watch: LME copper stocks +30% in 2 months, copper at a 12-month low.
