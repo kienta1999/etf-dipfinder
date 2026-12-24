@@ -1,0 +1,45 @@
+,theme,bucket,why
+XSD,semis,watch,watch: cause 6 < 7
+DTCR,reit,buy,"buy: cause 8 >= 7, stabilizing, R/R 2.13 >= 1.3, #1 in theme"
+SOXX,semis,watch,watch: cause 6 < 7
+PSI,semis,watch,watch: cause 6 < 7
+SMH,semis,watch,watch: cause 6 < 7
+GLD,gold,buy,"buy: cause 7 >= 7, catalyst 8 >= 7, R/R 4.37 >= 1.3, #1 in theme"
+BAI,ai/robot,watch,watch: cause 6 < 7
+COPX,base-metals,buy,"buy: cause 7 >= 7, catalyst 8 >= 7, R/R 2.81 >= 1.3, #1 in theme"
+ROBO,ai/robot,watch,watch: cause 6 < 7
+BOTZ,ai/robot,watch,watch: cause 6 < 7
+AIPO,ai/robot,watch,watch: cause 6 < 7
+PICK,base-metals,watch,watch: cause 6 < 7
+URNM,nuclear,buy,"buy: cause 8 >= 7, stabilizing, R/R 5.82 >= 1.3, #1 in theme"
+URA,nuclear,alt,"qualifies, but theme #2 behind URNM (one buy per theme)"
+NLR,nuclear,alt,"qualifies, but theme #3 behind URNM (one buy per theme)"
+XME,base-metals,watch,watch: cause 6 < 7
+QTUM,ai/robot,watch,watch: cause 5 < 7
+KBE,banks,watch,watch: cause 5 < 7; core path: necessity 7 < 8
+EWY,korea,watch,watch: no catalyst >= 7 (catalyst 6) and not stabilizing
+REMX,rare-earth,watch,watch: cause 5 < 7
+KRE,banks,watch,watch: cause 4 < 7; core path: necessity 7 < 8
+ARKQ,ai/robot,watch,watch: cause 6 < 7
+ICLN,clean,watch,watch: cause 5 < 7
+SLV,silver,watch,watch: cause 4 < 7
+KBWB,banks,watch,watch: cause 5 < 7; core path: necessity 7 < 8
+VNM,vietnam,watch,watch: cause 6 < 7
+GDXJ,gold,watch,watch: cause 5 < 7; core path: necessity 6 < 8
+GDX,gold,watch,watch: cause 6 < 7; core path: necessity 6 < 8
+AIQ,ai/robot,watch,watch: thin: R/R 1.11 < 1.3; cause 6 < 7
+FXI,china,watch,watch: cause 5 < 7
+LIT,lithium,watch,watch: cause 4 < 7
+ARGT,argentina,watch,watch: cause 6 < 7
+DRAM,semis,alt,"qualifies, but theme #5 behind XSD (one buy per theme)"
+KWEB,china,watch,watch: cause 4 < 7
+TAN,solar,watch,watch: cause 4 < 7
+ARKX,space,watch,watch: cause 5 < 7
+SIL,silver,watch,watch: cause 5 < 7
+ITB,housing,watch,watch: cause 4 < 7; no catalyst >= 7 (catalyst 5) and not stabilizing
+UFO,space,watch,watch: cause 5 < 7
+PBW,clean,watch,watch: cause 4 < 7
+IBIT,crypto-spot,watch,watch: cause 4 < 7; no catalyst >= 7 (catalyst 6) and not stabilizing
+BLOK,crypto-equity,watch,watch: cause 4 < 7; no catalyst >= 7 (catalyst 6) and not stabilizing
+ETHA,crypto-spot,watch,watch: cause 4 < 7
+WGMI,crypto-equity,avoid,cause veto: cause 3 <= 3
