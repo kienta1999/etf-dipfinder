@@ -30,11 +30,11 @@ ARKX,space,watch,watch: cause 6 < 7
 ICLN,clean,watch,watch: cause 5 < 7
 VNM,vietnam,watch,watch: cause 6 < 7
 UFO,space,watch,watch: cause 6 < 7
+ITB,housing,watch,watch: cause 6 < 7
 IBIT,crypto-spot,watch,watch: cause 5 < 7
 FXI,china,watch,watch: cause 6 < 7
 ARGT,argentina,watch,watch: cause 5 < 7
 DRAM,semis,watch,watch: cause 5 < 7
-ITB,housing,watch,watch: cause 6 < 7; no catalyst >= 7 (catalyst 5) and not stabilizing
 LIT,lithium,watch,watch: cause 4 < 7
 TAN,solar,watch,watch: cause 4 < 7
 KWEB,china,watch,watch: cause 5 < 7
