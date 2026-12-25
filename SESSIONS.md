@@ -923,3 +923,7 @@ Full panel (never lite), scan as of 2026-12-23 close, 44 candidates / 20 themes.
 
 ## 2026-12-24-r3 — etf-dip-pick-lite
 Lite, Claude Opus 5.5 (claude-opus-5-5), scan as of 2026-12-23 close, 44 candidates / 20 themes, 23 searches. Buy NLR; core none; alt URNM, URA; avoid none. Spot-check demoted PICK (and COPX/XME) to watch: LME copper stocks +30% in 2 months, copper at a 12-month low.
+
+## 2026-12-25 — etf-dip-pick panel
+
+Full panel by Muse Spark (scan as of the 2026-12-24 close): 43 candidates in 20 themes. Quick pass, 4 sequential Muse Spark lenses (cause, necessity, catalyst, basket; price deterministic) and a Muse Spark verifier, all fresh subagents with no access to other runs until consolidate. Buy COPX, GLD, DTCR, SLV, EWY, URA; core none; alt PICK, XME, URNM, GDX, NLR, DRAM; avoid ITB, WGMI (cause-3 vetoes); thin AIQ. No deviations from weighted score; no bucket overrides; semis/ai-robot high wtd but watch (cause 6/5 gate failures). Tranche: half now, half after Jan 8-14 index roll / Jan 26-27 FOMC. Verifier: all six buys confirmed, 0 demotions; regime FOMC Dec 9 +25bp to 4.00-4.25% 12-0, 10y 5.04% Dec 24, Brent USD 90.80 / WTI USD 80.93 Dec 24. Ledger: re-verification notes on 6 live rows, 0 new, 0 retracted. Memo: log/2026-12-25.md. Model: Muse Spark — full panel.
