@@ -930,3 +930,7 @@ Full panel by Muse Spark (scan as of the 2026-12-24 close): 43 candidates in 20 
 
 ## 2026-12-25-r2 — etf-dip-pick panel
 Full panel, Claude Opus 5.5 (claude-opus-5-5) orchestrator + 4 sequential Opus lens subagents + Opus verifier; scan as of 2026-12-24 close, 43 candidates / 20 themes. Buy PSI, GLD, BAI, COPX, DTCR, REMX, KBWB, NLR; core none; alt SOXX, XSD, SMH, QTUM, ROBO, AIPO, GDX, GDXJ, PICK, XME, URA, URNM; avoid none; thin AIQ. Verifier: 0 demotions; COPX cause fact contradicted (copper -2.93% YTD, not +2.9%), cause effectively 7, still buy. Ledger: TSMC-Q4-Jan14 and DHI-Q1-Jan19 added, 13 rows re-verified. ITB catalyst raised to floor 7. Memo: log/2026-12-25-r2.md.
+
+## 2026-12-26 — etf-dip-pick panel
+
+Full panel by Muse Spark (Muse Spark) (scan as of 2026-12-24 close): 43 candidates in 20 themes. Quick pass one search per theme, 4 sequential judgment lenses (cause, necessity, catalyst, basket; price deterministic) and a verifier, all fresh subagents blind to other runs until consolidate. Buy EWY, DTCR, NLR, GLD; core none; alt URA, URNM, GDX, GDXJ; avoid ITB (cause-3 veto); thin AIQ. No deviations from weighted score; no bucket overrides; semis top-wtd watches (cause 6 gate fail). Tranche: half now, half after Jan 26-27 FOMC (GLD first half before Jan 8 roll). Verifier: all 4 buys confirmed, 0 demotions; regime FOMC Dec 9 +25bp to 4.00-4.25% 12-0, SEP median 4.6% end-2027, 10y 5.04% Dec 24, Brent USD 90.80 / WTI USD 80.93 Dec 24; 4 ledger rows appended, 0 retracted. Memo: log/2026-12-26.md. Model: Muse Spark (Muse Spark) — full panel.
