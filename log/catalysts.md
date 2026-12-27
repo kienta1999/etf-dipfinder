@@ -494,6 +494,8 @@ verifiers had quoted the date from Cameco's own Q2 release. `check_memo.py` now 
 | macro | oil-Dec24 | Brent February settled USD 90.80/bbl (+0.17 percent) and WTI February settled USD 80.93/bbl (-0.44 percent) on Dec 24, 2026 (history row, no floor) | 2026-12-24 | Reuters settlements reported Dec 24, 2026 | 2026-12-26 |
 | gold | gold-Dec24 | Spot gold closed about USD 3,637/oz on Dec 24, 2026 (providers clustered USD 3,636-3,640; COMEX February settlement USD 3,646.70/oz) (history row, no floor) | 2026-12-24 | Spot market closes Dec 24, 2026; CME settlement reporting | 2026-12-26 |
 
+| nuclear | SPUT-YellowCake-Jan15 | Sprott Physical Uranium Trust (SPUT) must by 5:00 p.m. on 2027-01-15 either announce a firm intention to make an offer for Yellow Cake plc under UK Takeover Code Rule 2.7 or announce it does not intend to make an offer (Rule 2.8 statement); deadline extendable at Yellow Cake board request with Takeover Panel consent; advanced discussions on a possible recommended all-share-for-unit combination, pro forma AUM about USD 10bn, no certainty a firm offer will be made; SPUT plus Yellow Cake were about 23.5 percent of URNM on 2026-12-17 holdings (two-way outcome, dated trigger) | 2027-01-15 | Sprott Inc. press release 2026-12-18 (GlobeNewswire, sprott.com, fetched 2026-12-27): Rule 2.6(a) deadline 5:00 p.m. January 15, 2027; joint Rule 2.4 announcement same date; etf.net 2026-12-18 for URNM weight | 2026-12-27 |
+
 
 ## Disputed
 
