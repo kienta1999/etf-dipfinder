@@ -497,6 +497,8 @@ verifiers had quoted the date from Cameco's own Q2 release. `check_memo.py` now 
 | nuclear | SPUT-YellowCake-Jan15 | Sprott Physical Uranium Trust (SPUT) must by 5:00 p.m. on 2027-01-15 either announce a firm intention to make an offer for Yellow Cake plc under UK Takeover Code Rule 2.7 or announce it does not intend to make an offer (Rule 2.8 statement); deadline extendable at Yellow Cake board request with Takeover Panel consent; advanced discussions on a possible recommended all-share-for-unit combination, pro forma AUM about USD 10bn, no certainty a firm offer will be made; SPUT plus Yellow Cake were about 23.5 percent of URNM on 2026-12-17 holdings (two-way outcome, dated trigger) | 2027-01-15 | Sprott Inc. press release 2026-12-18 (GlobeNewswire, sprott.com, fetched 2026-12-27): Rule 2.6(a) deadline 5:00 p.m. January 15, 2027; joint Rule 2.4 announcement same date; etf.net 2026-12-18 for URNM weight | 2026-12-27 |
 
 
+| base-metals | LosBronces-Jan15 | Anglo American Los Bronces copper mine (Chile) suspension extended: SMA/environmental court extension Dec 26, 2026 keeps mine shut until at least Jan 15, 2027 (company Dec 24: further 15 business days; Sernageomin Dec 23 closure order has no end date); mine produced 164,600t in 2025, ~137,000t Jan-Sep 2026 (supply-tightening, no floor) | 2027-01-15 | Reuters Dec 26, 2026 via reports Dec 27, 2026 (SMA extension to Jan 15; Dec 19 closure, Dec 24 Anglo 15-business-day extension); LME cash copper USD 11,946/t Dec 24, 2026 | 2026-12-28 |
+
 ## Disputed
 
 Dates that sources contradict each other on. Not confirmed, so `carry_forward.py` prints them apart from the
