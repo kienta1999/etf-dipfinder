@@ -962,3 +962,7 @@ Full panel by Muse Spark (unknown) (scan as of 2026-12-29 close): 43 candidates 
 ## 2026-12-30-r2 — etf-dip-pick-lite
 
 Lite run by Claude Opus 5.5 (claude-opus-5-5) (scan as of 2026-12-29 close): 43 candidates in 20 themes, 23 searches (20 theme, 1 regime, 2 spot-check). Buy COPX, GLD, URNM, REMX; core none; alt PICK, GDX, URA, NLR, XME, GDXJ; avoid none; thin AIQ. No bucket deviations; semis rank below buys on cause 6. Spot-check COPX: copper USD 12,039/t Dec 22 vs COPX -38%, Jan 8 rebalance floor stands, no demotion. Tranche: half now, half after Jan 27 FOMC. Splits from today's panel mostly on cause (TAN/LIT/WGMI 5 here vs 3; COPX/GLD/REMX 7 vs panel watch). Memo: log/2026-12-30-r2-lite.md.
+
+## 2026-12-31 — etf-dip-pick-lite
+
+Lite run by Claude Opus 5.5 (claude-opus-5-5) (scan as of 2026-12-30 close): 43 candidates in 20 themes, 23 searches (20 theme, 1 regime, 2 spot-check). Buy GLD, KRE; core none; alt KBE, KBWB, GDXJ, GDX; avoid none; thin AIQ. No bucket deviations; KRE ranked above the cause-6 semis. Spot-check GLD: Jan 8-14 BCOM/GSCI gold buying est. 3.3-5bn still current, China 25th month of buying; no demotion. Tranche: half now, half after Jan 27 FOMC. Nuclear, clean, crypto-spot, argentina, china, space unverified (cause capped 5). Memo: log/2026-12-31-lite.md.
