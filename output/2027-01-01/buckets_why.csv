@@ -1,0 +1,42 @@
+,theme,bucket,why
+SMH,semis,watch,watch: cause 6 < 7
+SOXX,semis,watch,watch: cause 6 < 7
+XSD,semis,watch,watch: cause 6 < 7
+PSI,semis,watch,watch: cause 6 < 7
+PICK,base-metals,watch,watch: cause 6 < 7
+COPX,base-metals,watch,watch: cause 6 < 7
+BAI,ai/robot,watch,watch: cause 6 < 7
+NLR,nuclear,buy,"buy: cause 8 >= 7, stabilizing, R/R 5.46 >= 1.3, #1 in theme"
+AIPO,ai/robot,watch,watch: cause 6 < 7
+ROBO,ai/robot,watch,watch: cause 6 < 7
+XME,base-metals,watch,watch: cause 6 < 7
+GLD,gold,watch,watch: cause 6 < 7; core path: necessity 6 < 8
+KBE,banks,watch,watch: cause 5 < 7; core path: necessity 6 < 8
+URNM,nuclear,alt,"qualifies, but theme #2 behind NLR (one buy per theme)"
+SLV,silver,watch,watch: cause 6 < 7
+REMX,rare-earth,watch,watch: cause 5 < 7
+BOTZ,ai/robot,watch,watch: cause 6 < 7
+KBWB,banks,watch,watch: cause 5 < 7; core path: necessity 6 < 8
+GDX,gold,watch,watch: cause 6 < 7; core path: necessity 6 < 8
+URA,nuclear,alt,"qualifies, but theme #3 behind NLR (one buy per theme)"
+SIL,silver,watch,watch: cause 6 < 7
+KRE,banks,watch,watch: cause 5 < 7; core path: necessity 5 < 8
+ARKQ,ai/robot,watch,watch: cause 6 < 7
+GDXJ,gold,watch,watch: cause 6 < 7; core path: necessity 6 < 8
+EWT,taiwan,watch,watch: cause 6 < 7
+EWY,korea,watch,watch: cause 6 < 7
+DTCR,reit,watch,watch: cause 4 < 7
+DRAM,semis,watch,watch: cause 6 < 7
+ICLN,clean,watch,watch: cause 4 < 7
+AIQ,ai/robot,watch,watch: thin: R/R 1.27 < 1.3; cause 6 < 7
+VNM,vietnam,watch,watch: cause 5 < 7
+QTUM,ai/robot,watch,watch: cause 5 < 7
+KWEB,china,watch,watch: cause 4 < 7
+IBIT,crypto-spot,watch,watch: cause 4 < 7
+LIT,lithium,avoid,cause veto: cause 3 <= 3
+TAN,solar,avoid,cause veto: cause 3 <= 3
+ARGT,argentina,watch,watch: cause 5 < 7
+ITB,housing,watch,watch: cause 4 < 7
+BLOK,crypto-equity,watch,watch: cause 4 < 7
+ETHA,crypto-spot,watch,watch: cause 4 < 7
+WGMI,crypto-equity,avoid,cause veto: cause 3 <= 3
